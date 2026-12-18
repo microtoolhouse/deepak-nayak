@@ -27,11 +27,16 @@ A fast, mobile-first, accessible single-page portfolio website built for **Deepa
 ├── README.md                         # Setup, deployment & placeholders
 └── assets/
     ├── Deepak-Nayak-Resume.pdf       # Clean, privacy-safe 1-page resume PDF
+    ├── videos/
+    │   ├── lab-clip-1.mp4            # Microscopy & Maglumi 800 bench clip
+    │   └── lab-clip-2.mp4            # Automated analyzer workstation clip
     └── images/
         ├── deepak-portrait.webp      # Cropped microscope portrait (WebP)
         ├── deepak-portrait.jpg       # Portrait fallback (JPG)
         ├── pulse-care-certificate.webp        # Full experience certificate (lightbox)
         ├── pulse-care-certificate-thumb.webp  # Certificate preview thumbnail
+        ├── lab-clip-1-poster.webp    # Video 1 poster frame (WebP)
+        ├── lab-clip-2-poster.webp    # Video 2 poster frame (WebP)
         ├── og-image.png              # Social sharing preview (1200×630)
         └── apple-touch-icon.png      # iOS touch icon (180×180)
 ```

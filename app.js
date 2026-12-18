@@ -130,6 +130,14 @@
       wf4_d: "Monitor control readings, keep benches hygienic, follow safety rules, and flag anything needing review.",
       wf5_t: "Report Preparation",
       wf5_d: "Double-check entries against source specimens and prepare accurate documentation for pathologist sign-off.",
+      vid_kicker: "In the Lab",
+      vid_title: "Real moments at the pathology bench",
+      vid_desc: "Short clips from my day-to-day laboratory workspace with microscopy and analyzer equipment.",
+      vid1_title: "Microscopy & Maglumi 800 Bench",
+      vid1_sub: "Binocular microscope workspace with Snibe Maglumi 800 immunoassay analyzer.",
+      vid2_title: "Automated Analyzer Workstation",
+      vid2_sub: "Routine analyzer setup paired with computerized laboratory documentation.",
+      vid_fallback: "Your browser does not support embedded video playback.",
       contact_kicker: "Get in Touch",
       contact_title: "Hiring a Laboratory Technician in Gorakhpur?",
       contact_lead:
@@ -272,6 +280,14 @@
       wf4_d: "कंट्रोल रीडिंग की जांच, स्वच्छता और सुरक्षा नियमों का पालन, तथा संदेह होने पर सत्यापन।",
       wf5_t: "रिपोर्ट तैयारी",
       wf5_d: "स्रोत सैंपल से डेटा का मिलान कर पैथोलॉजिस्ट की समीक्षा हेतु सटीक रिपोर्ट तैयार करना।",
+      vid_kicker: "लैब की झलक",
+      vid_title: "पैथोलॉजी कार्यस्थल के वास्तविक दृश्य",
+      vid_desc: "माइक्रोस्कोपी और एनालाइज़र उपकरणों के साथ मेरे दैनिक प्रयोगशाला कार्यस्थल की झलक।",
+      vid1_title: "माइक्रोस्कोपी और Maglumi 800 बेंच",
+      vid1_sub: "बाइनोकुलर माइक्रोस्कोप और पीछे Snibe Maglumi 800 इम्यूनोएसे एनालाइज़र।",
+      vid2_title: "ऑटोमेटेड एनालाइज़र वर्कस्टेशन",
+      vid2_sub: "कंप्यूटरीकृत डॉक्यूमेंटेशन के साथ रूटीन एनालाइज़र कार्यस्थल।",
+      vid_fallback: "आपका ब्राउज़र एम्बेडेड वीडियो प्लेबैक सपोर्ट नहीं करता।",
       contact_kicker: "संपर्क करें",
       contact_title: "गोरखपुर में लैब टेक्नीशियन की तलाश है?",
       contact_lead:
@@ -630,6 +646,16 @@
     );
     sections.forEach((sec) => navObserver.observe(sec));
   }
+
+  /* Pause other lab videos when one starts playing */
+  const labVideos = document.querySelectorAll(".lab-video");
+  labVideos.forEach((vid) => {
+    vid.addEventListener("play", () => {
+      labVideos.forEach((other) => {
+        if (other !== vid && !other.paused) other.pause();
+      });
+    });
+  });
 
   /* Update footer copyright year if needed */
   const yearEl = document.getElementById("year");
