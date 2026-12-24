@@ -29,14 +29,22 @@ A fast, mobile-first, accessible single-page portfolio website built for **Deepa
     ├── Deepak-Nayak-Resume.pdf       # Clean, privacy-safe 1-page resume PDF
     ├── videos/
     │   ├── lab-clip-1.mp4            # Microscopy & Maglumi 800 bench clip
-    │   └── lab-clip-2.mp4            # Automated analyzer workstation clip
+    │   ├── lab-clip-2.mp4            # Agappe Mispa analyzer workstation clip
+    │   └── lab-clip-3.mp4            # Maglumi console & LIMS review clip
     └── images/
         ├── deepak-portrait.webp      # Cropped microscope portrait (WebP)
         ├── deepak-portrait.jpg       # Portrait fallback (JPG)
-        ├── pulse-care-certificate.webp        # Full experience certificate (lightbox)
-        ├── pulse-care-certificate-thumb.webp  # Certificate preview thumbnail
+        ├── ayush-pathology-certificate.webp        # Ayush Pathology certificate (lightbox)
+        ├── ayush-pathology-certificate-thumb.webp  # Ayush Pathology preview thumbnail
+        ├── pulse-care-certificate.webp             # Pulse Care certificate (lightbox)
+        ├── pulse-care-certificate-thumb.webp       # Pulse Care preview thumbnail
+        ├── bench-microscope-maglumi.webp           # Annotated microscope & Maglumi 800 bench photo
+        ├── bench-agappe-mispa.webp                 # Annotated Agappe Mispa analyzer photo
+        ├── culture-plate-2sector.webp              # 2-sector agar plate (patient IDs redacted)
+        ├── culture-plate-3sector.webp              # 3-sector agar plate (patient IDs redacted)
         ├── lab-clip-1-poster.webp    # Video 1 poster frame (WebP)
         ├── lab-clip-2-poster.webp    # Video 2 poster frame (WebP)
+        ├── lab-clip-3-poster.webp    # Video 3 poster frame (WebP)
         ├── og-image.png              # Social sharing preview (1200×630)
         └── apple-touch-icon.png      # iOS touch icon (180×180)
 ```
